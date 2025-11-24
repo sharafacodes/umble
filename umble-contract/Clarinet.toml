@@ -4,6 +4,10 @@ authors = []
 description = ""
 telemetry = true
 requirements = []
+[contracts.dao-governance]
+path = "contracts/dao-governance.clar"
+depends_on = []
+
 [contracts.fund-locking]
 path = "contracts/fund-locking.clar"
 depends_on = []
